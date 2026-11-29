@@ -5252,6 +5252,17 @@
       "changeable": 1
     },
     {
+      "key": "zxzj",
+      "name": "🍊┃在线┃外剧",
+      "type": 3,
+      "api": "csp_Zxzj",
+      "timeout": 15,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": "https://www.zxzjhd.com/"
+    },
+    {
       "key": "低端",
       "name": "⏮️┃低端┃外剧",
       "type": 3,
@@ -7727,6 +7738,11 @@
       }
     },
     {
+      "name": "m3u8",
+      "type": 0,
+      "url": "https://jx.m3u8.tv/jiexi/?url="
+    },
+    {
       "name": "看看",
       "type": 0,
       "url": "https://jx.m3u8.pw/?url="
@@ -7953,7 +7969,7 @@
       "group": "更新时间",
       "channels": [
         {
-          "name": "2026-11-29 10:41 更新 · 252 个频道",
+          "name": "2026-11-29 22:36 更新 · 265 个频道",
           "urls": [
             "http://127.0.0.1/"
           ]
