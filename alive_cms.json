@@ -20,15 +20,6 @@
     },
     {
       "key": "cms_3",
-      "name": "🥗┃非凡┃资源·ok线路1",
-      "type": 1,
-      "api": "http://ffzy1.tv/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "cms_4",
       "name": "🍀┃非凡┃资源·二月红接口",
       "type": 1,
       "api": "http://ffzy5.tv/api.php/provide/vod",
@@ -37,7 +28,7 @@
       "filterable": 1
     },
     {
-      "key": "cms_5",
+      "key": "cms_4",
       "name": "🕹️淘片┃采集·ok线路1",
       "type": 1,
       "api": "https://taopianapi.com/cjapi/mc/vod/json.html",
@@ -46,7 +37,7 @@
       "filterable": 1
     },
     {
-      "key": "cms_6",
+      "key": "cms_5",
       "name": "🦊火狐采集·ok线路1",
       "type": 1,
       "api": "https://hhzyapi.com/api.php/provide/vod/",
@@ -55,7 +46,7 @@
       "filterable": 1
     },
     {
-      "key": "cms_7",
+      "key": "cms_6",
       "name": "🎏百度┃采集·ok线路1",
       "type": 1,
       "api": "https://api.apibdzy.com/api.php/provide/vod/?ac=list",
@@ -64,7 +55,7 @@
       "filterable": 1
     },
     {
-      "key": "cms_8",
+      "key": "cms_7",
       "name": "🦔暴風┃采集·荐片",
       "type": 1,
       "api": "https://bfzyapi.com/api.php/provide/vod",
@@ -73,7 +64,7 @@
       "filterable": 1
     },
     {
-      "key": "cms_9",
+      "key": "cms_8",
       "name": "🦚360┃采集·荐片",
       "type": 1,
       "api": "https://360zy.com/api.php/provide/vod?",
@@ -82,7 +73,7 @@
       "filterable": 1
     },
     {
-      "key": "cms_10",
+      "key": "cms_9",
       "name": "🌪️暴风影音",
       "type": 1,
       "api": "https://app.bfzyapi.com/api.php/provide/vod/",
@@ -91,7 +82,7 @@
       "filterable": 1
     },
     {
-      "key": "cms_11",
+      "key": "cms_10",
       "name": "影视 | 电影天堂",
       "type": 1,
       "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
@@ -100,7 +91,7 @@
       "filterable": 1
     },
     {
-      "key": "cms_12",
+      "key": "cms_11",
       "name": "影视 | 天涯",
       "type": 1,
       "api": "http://tyyszy.com/api.php/provide/vod",
@@ -109,7 +100,7 @@
       "filterable": 1
     },
     {
-      "key": "cms_13",
+      "key": "cms_12",
       "name": "影视 | 量子[直连]",
       "type": 1,
       "api": "https://cj.lziapi.com/api.php/provide/vod/",
@@ -118,16 +109,7 @@
       "filterable": 1
     },
     {
-      "key": "cms_14",
-      "name": "影视 | 非凡[直连]",
-      "type": 1,
-      "api": "http://ffzy.tv/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "cms_15",
+      "key": "cms_13",
       "name": "️天堂┃采集",
       "type": 1,
       "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8/at/m3u8/",
@@ -136,7 +118,7 @@
       "filterable": 1
     },
     {
-      "key": "cms_16",
+      "key": "cms_14",
       "name": "红牛资源(切)",
       "type": 1,
       "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
@@ -145,7 +127,7 @@
       "filterable": 1
     },
     {
-      "key": "cms_17",
+      "key": "cms_15",
       "name": "闪电资源(切)",
       "type": 1,
       "api": "http://sdzyapi.com/api.php/provide/vod/",
@@ -154,7 +136,7 @@
       "filterable": 1
     },
     {
-      "key": "cms_18",
+      "key": "cms_16",
       "name": "新浪资源(切)",
       "type": 1,
       "api": "http://api.xinlangapi.com/xinlangapi.php/provide/vod/",
